@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# Nix
+result
+result-*
+.direnv/
+
+# Runtime state (index, config, cached answers)
+config.toml
+*.db
+*.sqlite
